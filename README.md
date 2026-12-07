@@ -1,33 +1,33 @@
 # Hi, I'm Yasmen Ahmad Kashout 👋
 
-**Software Engineer & Flutter Developer** based in Erbil, Iraq. I build AI-powered mobile apps on clean architecture and scalable APIs.
+**Software Engineer & Flutter Developer** based in Erbil, Iraq, specializing in AI-powered mobile apps and scalable architectures.
 
-🌐 **Portfolio:** [v0-yasmen-kashout.vercel.app](https://vercel.app)  
-
+🌐 **Live Portfolio:** [v0-yasmen-kashout.vercel.app](https://vercel.app)  
 ---
 
 ### 🎓 Education & Experience
-* **Software Engineering Intern** at **AYC IT Healthcare** *(Nov 2026 – Present)*
-* **MSc Student in Software Engineering** at **University of Kurdistan Hewlêr (UKH)**
-* **BSc in Software Engineering (First-Class Honors)** — **Cihan University-Erbil** *(2026, Ranked 1st)*
+* **Software Engineering Intern** at **AYC IT Healthcare** & **MSc Student in Software Engineering** at **University of Kurdistan Hewlêr (UKH)** *(Present)*
+* **BSc in Software Engineering (First-Class Honors)** — **Cihan University-Erbil** *(2026, Ranked 1st — 85.075%)*
 * **Former Software Engineering Intern** at **AsiaCell** *(Aug 2025)*
-* **Achievements:** Participated in Huawei AI project competition (ARMA AI) and certified workshops in software engineering & generative AI.
+* **Achievements:** Huawei AI project competition participant (ARMA AI) and certified workshops graduate.
 
 ---
 
-### 📂 Projects Portfolio
-> *Note: Source code repositories are private for intellectual property protection. Demos and designs are available on my [Portfolio Website](https://vercel.app).*
+### 📂 Projects Showcase
+> *Full interactive case studies and source code details are available on my [Portfolio Website](https://vercel.app).*
 
-1. **Tammeni** *(In Progress)* – Care app connecting young adults with older parents' health/medication schedules (`Flutter`, `FastAPI`, `Supabase`, `Firebase`).
-2. **EduNova** *(2026)* – AI-powered educational platform with multilingual support and integrated chatbot (`Flutter`, `FastAPI`, `PostgreSQL`, `Generative AI`).
-3. **Skillora** *(2026)* – Dual-pathway AI career and academic roadmap mobile app (`Flutter`, `Firebase`, `Generative AI`).
-4. **Sales Management System** *(2026)* – Arabic platform for customer operations and field sales teams (`Flutter`, `Riverpod`, `Supabase`).
-5. **Fake News Detection** *(2025)* – ML news classifier using Random Forest (`Python`, `Scikit-learn`, `Streamlit`).
-6. **Puzzles Website** *(2024–2025)* – Interactive word and chemistry puzzle platform (`HTML`, `CSS`, `JavaScript`, `PHP`).
+* **Tammeni:** Care and connection mobile app for young adults to monitor older parents' health and medication.
+* **EduNova:** Multi-language AI educational platform with real-time chat and AI insights (Honors Capstone).
+* **Skillora:** AI career and academic roadmap application for salary estimates and study schedules.
+* **Sales Management System:** Arabic web dashboard and mobile platform for customer operations and field teams.
+* **Fake News Detection:** Real-time machine-learning news classifier powered by Random Forest and Streamlit.
+* **Puzzles Website:** Browser-based word and chemistry puzzle games platform built from scratch.
+
+*(يمكنك الاطلاع على كود الصور الكامل وتفاصيل المشاريع مباشرة عبر [v0-yasmen-kashout.vercel.app](https://vercel.app))*
 
 ---
 
 ### 🛠️ Technical Toolkit
-* **Mobile & Frontend:** Flutter, Dart, Provider, Riverpod, BLoC, HTML/CSS/JS, Figma
+* **Mobile & Frontend:** Flutter, Dart, Provider, Riverpod, BLoC / Cubit, HTML/CSS/JS, Figma
 * **Backend & Databases:** Python, FastAPI, PostgreSQL, Supabase, Firebase, PHP
 * **AI & DevOps:** Generative AI APIs, Scikit-learn, Streamlit, Railway, Git, Postman
