@@ -4,7 +4,6 @@
 I build AI-powered mobile apps on clean architecture, backed by scalable APIs.
 
 🌐 **Live Portfolio & Case Studies:** [v0-yasmen-kashout.vercel.app](https://v0-yasmen-kashout.vercel.app/)  
-📧 **Contact:** yasotaleb05@gmail.com  
 
 ---
 
