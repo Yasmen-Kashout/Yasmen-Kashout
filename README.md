@@ -29,15 +29,15 @@ AI career and academic roadmap mobile application (`Flutter`, `Provider`, `Fireb
 
 #### 4. Sales Management System *(2026)*
 Arabic web dashboard and mobile platform for customer operations and field teams (`Flutter`, `Riverpod`, `Supabase`).  
-<img src="https://vercel.app" width="350" />
+<img src="https://vercel.app" width="400" />
 
 #### 5. Fake News Detection *(2025)*
 Real-time machine-learning news classifier powered by Random Forest (`Python`, `Scikit-learn`, `Streamlit`).  
-<img src="https://vercel-storage.com" width="350" />
+<img src="https://vercel-storage.com" width="400" />
 
 #### 6. Puzzles Website *(2024–2025)*
 Browser-based word and chemistry puzzle games platform (`HTML`, `CSS`, `JavaScript`, `PHP`).  
-<img src="https://vercel.app" width="350" />
+<img src="https://vercel.app" width="400" />
 
 ---
 
